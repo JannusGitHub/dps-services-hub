@@ -1,0 +1,52 @@
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Node.js dependencies
+node_modules/
+
+# Composer dependencies
+vendor/
+
+# Cache & Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+storage/logs/
+a3b185f1-35fd-42d6-b476-028c3b779289/cron/logs/
+storage/framework/cache/
+storage/framework/sessions/
+storage/framework/views/
+
+# Environment settings
+.env
+.env.local
+.env.*.local
+
+# Editor-specific files
+.idea/
+.vscode/
+*.swp
+
+# Database files (ignore SQLite databases)
+*.sqlite
+*.sqlite3
+database/database.sqlite
+database/database.sqlite3
+
+# PHPUnit test results
+phpunit.xml
+phpunit.xml.dist
+tests/_output/
+
+importer.php
+logos/
+
+# Environment-specific cron runner (paths differ per server)
+a3b185f1-35fd-42d6-b476-028c3b779289/cron/run-digest.bat
+a3b185f1-35fd-42d6-b476-028c3b779289/cron/send-monthly-digest.php
+a3b185f1-35fd-42d6-b476-028c3b779289/cron/logs
+
+
+.claude/
