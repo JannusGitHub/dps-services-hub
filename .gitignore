@@ -20,7 +20,7 @@ storage/framework/sessions/
 storage/framework/views/
 
 # Environment settings
-.env
+
 .env.local
 .env.*.local
 
